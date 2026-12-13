@@ -10,7 +10,7 @@ top to bottom.*
 > ⚠️ **Updated:** the blueprint no longer bundles a Render Postgres. Render's free
 > Postgres **expires after 30 days**, so `infra/render.yaml` now uses an **external
 > Neon** database (`DATABASE_URL` is a manual secret). Treat "Route A / All-Render
-> Postgres" below as historical — follow **[`DEPLOY.md`](./DEPLOY.md)** (Neon route)
+> Postgres" below as historical — follow **[`DEPLOY.md`](../DEPLOY.md)** (Neon route)
 > for the current, supported steps.
 
 ---
