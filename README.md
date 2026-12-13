@@ -82,6 +82,11 @@ E2E_DATABASE_URL=postgres://…/reveal_test pnpm --filter @reveal/api test
 
 ## Docs
 
+- [`DEPLOY.md`](./DEPLOY.md) — how to deploy (Neon route).
+- [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) — how the app is built, in plain terms
+  (PDF copy alongside).
+- [`docs/ZERO_COST_DEPLOYMENT_PLAN.md`](./docs/ZERO_COST_DEPLOYMENT_PLAN.md) — running it on
+  free tiers (PDF copy alongside).
 - [`docs/DEVELOPMENT_BLUEPRINT.md`](./docs/DEVELOPMENT_BLUEPRINT.md) — folder structure, database
   DDL, and server architecture.
 - [`docs/reference/`](./docs/reference) — the five source specs (data schema, app flow, Channel A/B
